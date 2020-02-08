@@ -1,1 +1,1 @@
-![](http://saphrym.com/images/cipratech/CipraTechBanner.jpg)
+[Akliz](![](http://saphrym.com/images/cipratech/akliz.png))
