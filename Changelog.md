@@ -18,5 +18,5 @@ None
 
 # v0.0.1
 
-Alpha Release
+[Alpha Release](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.1)
 
