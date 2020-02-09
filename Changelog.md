@@ -4,7 +4,17 @@
 
 # v0.0.2 (Not available yet)
 
-**+** [Lenient Creepers](https://www.curseforge.com/minecraft/mc-mods/lenient-creepers)
+### Added Mods
+[Lenient Creepers](https://www.curseforge.com/minecraft/mc-mods/lenient-creepers)
+
+### Removed Mods
+None
+
+### Updated Mods
+None
+
+### Config Changes
+None
 
 # v0.0.1
 
