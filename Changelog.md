@@ -8,7 +8,7 @@
 [Lenient Creepers](https://www.curseforge.com/minecraft/mc-mods/lenient-creepers)
 
 ### Removed Mods
-None
+[Better Bedrock Generator](https://www.curseforge.com/minecraft/mc-mods/better-bedrock-generator)
 
 ### Updated Mods
 None
