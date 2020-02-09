@@ -16,7 +16,6 @@ None
 ### Config Changes
 None
 
-# v0.0.1
+# [v0.0.1](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.1)
 
-[Alpha Release](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.1)
-
+Alpha Release
