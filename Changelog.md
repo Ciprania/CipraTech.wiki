@@ -5,11 +5,11 @@
 # v0.0.2 (Not available yet)
 
 ### Added Mods
-[Lenient Creepers](https://www.curseforge.com/minecraft/mc-mods/lenient-creepers)
++ [Lenient Creepers](https://www.curseforge.com/minecraft/mc-mods/lenient-creepers)
 
 ### Removed Mods
-[Better Bedrock Generator](https://www.curseforge.com/minecraft/mc-mods/better-bedrock-generator)
-[Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) _Temporarily until it works again._
++ [Better Bedrock Generator](https://www.curseforge.com/minecraft/mc-mods/better-bedrock-generator)
++ [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) _Temporarily until it works again._
 
 ### Updated Mods
 None
