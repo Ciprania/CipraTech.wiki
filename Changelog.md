@@ -10,6 +10,7 @@
 ### Removed Mods
 + [Better Bedrock Generator](https://www.curseforge.com/minecraft/mc-mods/better-bedrock-generator)
 + [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) _Temporarily until it works again._
++ [Ma-Essentials](https://www.curseforge.com/minecraft/mc-mods/maessentials)
 
 ### Updated Mods
 None
