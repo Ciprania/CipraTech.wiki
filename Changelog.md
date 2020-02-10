@@ -16,7 +16,7 @@
 ### Config Changes
 +
 
-# v0.0.2
+# [v0.0.2](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.2)
 
 ### Added Mods
 + [Lenient Creepers](https://www.curseforge.com/minecraft/mc-mods/lenient-creepers)
