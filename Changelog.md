@@ -6,6 +6,8 @@
 
 ### Added Mods
 + [Lenient Creepers](https://www.curseforge.com/minecraft/mc-mods/lenient-creepers)
++ [Ultimate Car Mod](https://www.curseforge.com/minecraft/mc-mods/ultimate-car-mod)
++ [Useful Hats](https://www.curseforge.com/minecraft/mc-mods/useful-hats)
 
 ### Removed Mods
 + [Better Bedrock Generator](https://www.curseforge.com/minecraft/mc-mods/better-bedrock-generator)
