@@ -14,7 +14,13 @@
 + [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage) _Temporarily until it works again._
 
 ### Updated Mods
-None
++ Biomes O'Plenty
++ ChemLib
++ Engineer's Tools
++ Harvest
++ Open Blocks Elevator
++ Resourceful Tools
++ Tool Belt
 
 ### Config Changes
 None
