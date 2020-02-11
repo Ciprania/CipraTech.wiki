@@ -15,7 +15,7 @@
 + 
 
 ### Config Changes
-+
++ Removed Tin and Copper generation from Silent's Mechanisms
 
 # [v0.0.2](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.2)
 
