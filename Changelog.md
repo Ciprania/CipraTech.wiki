@@ -8,7 +8,8 @@
 + 
 
 ### Removed Mods
-+ 
++ DefaultAmplified
++ Inventory Hud+
 
 ### Updated Mods
 + 
