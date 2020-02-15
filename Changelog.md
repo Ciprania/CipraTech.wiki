@@ -5,11 +5,13 @@
 # v0.0.3 (Not available yet)
 
 ### Added Mods
-+ 
++ BacCreeperNoBoomBoom
++ Inventory Tweaks Reborn
 
 ### Removed Mods
 + DefaultAmplified
 + Inventory Hud+
++ Inventory Sorter
 
 ### Updated Mods
 + Fruit Trees
