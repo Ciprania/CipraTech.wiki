@@ -10,8 +10,10 @@
 
 ### Removed Mods
 + DefaultAmplified
++ Dye it Yourself
 + Inventory Hud+
 + Inventory Sorter
++ Peaceful Surface
 
 ### Updated Mods
 + Fruit Trees
@@ -36,6 +38,7 @@
 
 ### Config Changes
 + Removed Tin and Copper generation from Silent's Mechanisms
++ Removed Xaero's Minimap Update Notice
 
 # [v0.0.2](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.2)
 
