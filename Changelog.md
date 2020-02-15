@@ -12,7 +12,25 @@
 + Inventory Hud+
 
 ### Updated Mods
-+ 
++ Fruit Trees
++ Alchemistry
++ Biomes O' Plenty
++ Camera Mod
++ Corail Tombstone
++ Draw Bridge
++ Engineer's Decor
++ Entangled
++ Gauges and Switches
++ Macaw's Roofs
++ Morpheus
++ Open Blocks Elevator
++ Pack Menu
++ Resourceful Tools
++ Silent Gear
++ The Veggie Way
++ Ultimate Car Mod
++ Useful Hats
++ Xaero's Minimap
 
 ### Config Changes
 + Removed Tin and Copper generation from Silent's Mechanisms
