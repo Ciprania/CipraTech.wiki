@@ -9,6 +9,15 @@
 + Campfire Torches
 
 ### Updated Mods
++ Forge 31.1.9
++ Biomes O'Plenty
++ Camera Mod
++ JAOPCA
++ Mekanism
++ Mekanism Generators
++ Mekanism Tools
++ Nature's Compass
+
 ### Config Changes
 + Added recipe for 2 torches from 1 stick in campfire (Thanks TheDarkPreacher!)
 
