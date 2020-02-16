@@ -6,8 +6,11 @@
 
 ### Added Mods
 ### Removed Mods
++ Campfire Torches
+
 ### Updated Mods
 ### Config Changes
++ Added recipe for 2 torches from 1 stick in campfire (Thanks TheDarkPreacher!)
 
 # [v0.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.3)
 
