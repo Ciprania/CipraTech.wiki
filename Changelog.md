@@ -5,6 +5,8 @@
 # [v0.0.4]() (Not available yet)
 
 ### Added Mods
++ Patchouli
+
 ### Removed Mods
 + Campfire Torches
 
