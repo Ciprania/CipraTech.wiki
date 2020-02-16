@@ -2,10 +2,17 @@
 
 **+** _Added_ **-** _Removed_ **^** _Updated_ **c** _Config Change_
 
-# v0.0.3 (Not available yet)
+# [v0.0.4]() (Not available yet)
 
 ### Added Mods
-+ BacCreeperNoBoomBoom
+### Removed Mods
+### Updated Mods
+### Config Changes
+
+# [v0.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.3) (Not available yet)
+
+### Added Mods
++ BadCreeperNoBoomBoom
 + Inventory Tweaks Reborn
 
 ### Removed Mods
