@@ -9,7 +9,7 @@
 ### Updated Mods
 ### Config Changes
 
-# [v0.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.3) (Not available yet)
+# [v0.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.3)
 
 ### Added Mods
 + BadCreeperNoBoomBoom
