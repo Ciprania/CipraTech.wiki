@@ -6,9 +6,11 @@
 
 ### Added Mods
 + Patchouli
++ Trash Slot
 
 ### Removed Mods
 + Campfire Torches
++ Ma Essentials
 
 ### Updated Mods
 + Forge 31.1.9
