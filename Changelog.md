@@ -6,6 +6,8 @@
 
 ### Added Mods
 + Carpet Stairs Mod
++ Dank Storage
++ Mixin Bootstrap (for Dank Storage)
 + Patchouli
 + Spark
 + Trash Slot
