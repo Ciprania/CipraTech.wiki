@@ -5,6 +5,7 @@
 # [v0.0.4]() (Not available yet)
 
 ### Added Mods
++ Carpet Stairs Mod
 + Patchouli
 + Trash Slot
 
