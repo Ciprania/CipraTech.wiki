@@ -7,6 +7,7 @@
 ### Added Mods
 + Carpet Stairs Mod
 + Patchouli
++ Spark
 + Trash Slot
 
 ### Removed Mods
@@ -22,6 +23,7 @@
 + Mekanism Generators
 + Mekanism Tools
 + Nature's Compass
++ U Team Core
 
 ### Config Changes
 + Added recipe for 2 torches from 1 stick in campfire (Thanks TheDarkPreacher!)
