@@ -3,6 +3,7 @@
 # [v0.0.5]() (Not available yet)
 
 ### Added Mods
++ AppleSkin
 + Backpacked
 + MrCrayfish's Furniture Mod
 + MrCrayfish's Vehicle Mod
