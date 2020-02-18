@@ -3,12 +3,14 @@
 # [v0.0.5]() (Not available yet)
 
 ### Added Mods
++ Backpacked
 + MrCrayfish's Vehicle Mod
 
 ### Removed Mods
 + Beenfo
 + GameMenuModOptions
 + Client Tweaks
++ Simply Backpacks
 + Ultimate Car Mod
 
 ### Updated Mods
