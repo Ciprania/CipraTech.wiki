@@ -2,6 +2,16 @@
 
 # [v0.0.5]() (Not available yet)
 
+### Added Mods
+
+### Removed Mods
+
+### Updated Mods
++ Draw Bridge
+
+### Config Changes
+
+
 # [v0.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.4)
 
 ### Added Mods
