@@ -6,7 +6,6 @@
 + MrCrayfish's Vehicle Mod
 
 ### Removed Mods
-+ Ultimate Car Mod
 
 ### Updated Mods
 + Draw Bridge
