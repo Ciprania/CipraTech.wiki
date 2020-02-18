@@ -4,6 +4,7 @@
 
 ### Added Mods
 + Backpacked
++ MrCrayfish's Furniture Mod
 + MrCrayfish's Vehicle Mod
 
 ### Removed Mods
