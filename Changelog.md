@@ -17,7 +17,7 @@
 + Ma Essentials
 
 ### Updated Mods
-+ Forge 31.1.13
++ **Forge 31.1.14**
 + Biomes O'Plenty
 + Camera Mod
 + JAOPCA
@@ -26,6 +26,7 @@
 + Mekanism Tools
 + Nature's Compass
 + U Team Core
++ The Veggie Way
 
 ### Config Changes
 + Added recipe for 2 torches from 1 stick in campfire (Thanks TheDarkPreacher!)
