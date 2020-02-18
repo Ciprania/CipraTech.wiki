@@ -2,7 +2,7 @@
 
 # [v0.0.5]() (Not available yet)
 
-# [v0.0.4]() (Not available yet)
+# [v0.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.4)
 
 ### Added Mods
 + Carpet Stairs Mod
