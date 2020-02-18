@@ -1,6 +1,6 @@
 ![](http://saphrym.com/images/cipratech/CipraTechBanner.jpg)
 
-**+** _Added_ **-** _Removed_ **^** _Updated_ **c** _Config Change_
+# [v0.0.5]() (Not available yet)
 
 # [v0.0.4]() (Not available yet)
 
