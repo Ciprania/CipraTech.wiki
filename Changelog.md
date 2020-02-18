@@ -15,7 +15,10 @@
 + Ultimate Car Mod
 
 ### Updated Mods
++ Biomes O'Plenty
 + Draw Bridge
++ Inventory Tweaks Reborn
++ Xaero's Minimap
 
 ### Config Changes
 + Disabled wisps in Silent's Gems
