@@ -3,13 +3,16 @@
 # [v0.0.5]() (Not available yet)
 
 ### Added Mods
++ MrCrayfish's Vehicle Mod
 
 ### Removed Mods
++ Ultimate Car Mod
 
 ### Updated Mods
 + Draw Bridge
 
 ### Config Changes
++ Disabled wisps in Silent's Gems
 
 
 # [v0.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.4)
