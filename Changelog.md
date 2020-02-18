@@ -6,6 +6,9 @@
 + MrCrayfish's Vehicle Mod
 
 ### Removed Mods
++ Beenfo
++ GameMenuModOptions
++ Client Tweaks
 
 ### Updated Mods
 + Draw Bridge
