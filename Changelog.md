@@ -9,6 +9,7 @@
 + Beenfo
 + GameMenuModOptions
 + Client Tweaks
++ Ultimate Car Mod
 
 ### Updated Mods
 + Draw Bridge
