@@ -21,6 +21,7 @@
 + CraftTweaker
 + Draw Bridge
 + Inventory Tweaks Reborn
++ Resourceful Tools
 + Xaero's Minimap
 
 ### Config Changes
