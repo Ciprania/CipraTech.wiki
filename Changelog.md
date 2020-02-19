@@ -18,6 +18,7 @@
 
 ### Updated Mods
 + Biomes O'Plenty
++ CraftTweaker
 + Draw Bridge
 + Inventory Tweaks Reborn
 + Xaero's Minimap
