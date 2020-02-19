@@ -1,6 +1,6 @@
 ![](http://saphrym.com/images/cipratech/CipraTechBanner.jpg)
 
-# [v0.0.5]() (Not available yet)
+# [v1.0.0]() (Not available yet)
 
 ### Added Mods
 + AppleSkin
@@ -30,7 +30,7 @@
 + Changed readTimeout to 240 from 90 in RandomPatches
 + Added a book to Patchouli
 + Fixed PackMenu
-+ Configured Lost Cities to a Custom Setting
++ Configured Lost Cities to Default for Servers (requires the 'world' folder included in the server files)
 
 
 # [v0.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.4)
