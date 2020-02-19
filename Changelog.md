@@ -9,7 +9,9 @@
 + Improved Stations
 
 ### Updated Mods
-+ 
++ Biomes O'Plenty
++ PackMenu
++ Silent's Gems
 
 ### Config Changes
 + 
