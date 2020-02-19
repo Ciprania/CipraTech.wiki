@@ -29,6 +29,7 @@
 + Changed readTimeout to 240 from 90 in RandomPatches
 + Added a book to Patchouli
 + Fixed PackMenu
++ Configured Lost Cities to a Custom Setting
 
 
 # [v0.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.4)
