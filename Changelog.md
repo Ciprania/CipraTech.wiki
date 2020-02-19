@@ -1,6 +1,20 @@
 ![](http://saphrym.com/images/cipratech/CipraTechBanner.jpg)
 
-# [v1.0.0]() (Not available yet)
+# [v1.0.1](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.1) (Not Available Yet)
+
+### Added Mods
++ Crafting Station
+
+### Removed Mods
++ Improved Stations
+
+### Updated Mods
++ 
+
+### Config Changes
++ 
+
+# [v1.0.0](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.0)
 
 ### Added Mods
 + AppleSkin
