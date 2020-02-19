@@ -25,6 +25,9 @@
 
 ### Config Changes
 + Disabled wisps in Silent's Gems
++ Changed Backpacked to 3 rows of 9 (27 slots)
++ Changed readTimeout to 240 from 90 in RandomPatches
++ Added a book to Patchouli
 
 
 # [v0.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v0.0.4)
@@ -39,6 +42,7 @@
 
 ### Removed Mods
 + Campfire Torches
++ Harvest (PickleTweaks includes right-click harvesting)
 + Ma Essentials
 
 ### Updated Mods
