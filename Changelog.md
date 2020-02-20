@@ -7,6 +7,7 @@
 
 ### Removed Mods
 + Improved Stations
++ More Charcoal
 
 ### Updated Mods
 + Biomes O'Plenty
