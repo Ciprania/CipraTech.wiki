@@ -9,6 +9,7 @@
 ### Removed Mods
 + Improved Stations
 + More Charcoal
++ Swing Through Grass
 
 ### Updated Mods
 + Biomes O'Plenty
@@ -18,7 +19,8 @@
 + U Team Core
 
 ### Config Changes
-+ Added datapack recipe for Fuelium from Ethylene
++ Added datapack recipe for Fuelium from Ethylene (Thanks Mallrat!)
++ Added alternate recipes for black dye from coal/charcoal (Thanks TheDarkPreacher!)
 
 # [v1.0.0](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.0)
 
