@@ -10,6 +10,7 @@
 ### Removed Mods
 + Improved Stations
 + More Charcoal
++ Simple Chunkloaders
 + Swing Through Grass
 
 ### Updated Mods
