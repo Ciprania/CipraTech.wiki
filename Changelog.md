@@ -4,6 +4,7 @@
 
 ### Added Mods
 + Crafting Station
++ The Loader (for datapacks)
 
 ### Removed Mods
 + Improved Stations
@@ -12,10 +13,12 @@
 ### Updated Mods
 + Biomes O'Plenty
 + PackMenu
++ Silent Gear
 + Silent's Gems
++ U Team Core
 
 ### Config Changes
-+ 
++ Added datapack recipe for Fuelium from Ethylene
 
 # [v1.0.0](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.0)
 
