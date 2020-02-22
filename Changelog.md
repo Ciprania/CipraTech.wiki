@@ -8,6 +8,7 @@
 + The Loader (for datapacks)
 
 ### Removed Mods
++ Buzzier Bees
 + Improved Stations
 + More Charcoal
 + Simple Chunkloaders
