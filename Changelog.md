@@ -19,6 +19,7 @@
 + PackMenu
 + Silent Gear
 + Silent's Gems
++ Snad
 + U Team Core
 
 ### Config Changes
