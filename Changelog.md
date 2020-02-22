@@ -24,8 +24,10 @@
 ### Config Changes
 + Added datapack recipe for Fuelium from Ethylene (Thanks Mallrat!)
 + Added alternate recipes for black dye from coal/charcoal (Thanks TheDarkPreacher!)
++ Fixed drying rack recipe conflict (Thanks TheDarkPreacher!)
 + Removed corrupted slimes and fire causing events from Silent's Gems
 + Stopped fruit from dropping automatically in Fruit Trees
++ Fixed pile of bricks recipe conflict (Thanks TheDarkPreacher!)
 
 # [v1.0.0](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.0)
 
