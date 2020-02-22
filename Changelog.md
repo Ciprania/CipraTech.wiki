@@ -5,7 +5,6 @@
 ### Added Mods
 + Crafting Station
 + Goblin Traders
-+ Storage Drawers
 + The Loader (for datapacks)
 
 ### Removed Mods
