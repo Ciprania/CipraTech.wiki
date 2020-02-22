@@ -23,6 +23,7 @@
 
 ### Config Changes
 + Added datapack recipe for Fuelium from Ethylene (Thanks Mallrat!)
++ Added datapack recipe for HDPE pellets from Fuelium (Thanks Mallrat!)
 + Added alternate recipes for black dye from coal/charcoal (Thanks TheDarkPreacher!)
 + Fixed drying rack recipe conflict (Thanks TheDarkPreacher!)
 + Removed corrupted slimes and fire causing events from Silent's Gems
