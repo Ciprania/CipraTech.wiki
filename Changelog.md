@@ -28,6 +28,7 @@
 + Removed corrupted slimes and fire causing events from Silent's Gems
 + Stopped fruit from dropping automatically in Fruit Trees
 + Fixed pile of bricks recipe conflict (Thanks TheDarkPreacher!)
++ Added wisp essence recipes (Thanks TheDarkPreacher!)
 
 # [v1.0.0](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.0)
 
