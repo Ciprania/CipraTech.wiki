@@ -4,7 +4,6 @@
 
 ### Added Mods
 + Crafting Station
-+ Goblin Traders
 + The Loader (for datapacks)
 
 ### Removed Mods
