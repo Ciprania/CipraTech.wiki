@@ -4,6 +4,7 @@
 
 ### Added Mods
 + Crafting Station
++ Decorative Blocks
 + The Loader (for datapacks)
 
 ### Removed Mods
