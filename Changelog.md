@@ -40,6 +40,7 @@
 + Added wisp essence recipes (Thanks TheDarkPreacher!)
 + Fixed all salt related recipe issues.
 + Removed saltpeter from forge:salt. Why was it there to begin with?!
++ Added cheaper concrete recipes (Thanks Mallrat!)
 
 # [v1.0.0](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.0)
 
