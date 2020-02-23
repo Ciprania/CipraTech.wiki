@@ -33,6 +33,8 @@
 + Stopped fruit from dropping automatically in Fruit Trees (First by config, then by mod ban hammer.)
 + Fixed pile of bricks recipe conflict (Thanks TheDarkPreacher!)
 + Added wisp essence recipes (Thanks TheDarkPreacher!)
++ Fixed all salt related recipe issues.
++ Removed saltpeter from forge:salt. Why was it there to begin with?!
 
 # [v1.0.0](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.0)
 
