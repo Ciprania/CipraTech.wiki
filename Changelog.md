@@ -31,7 +31,7 @@
 + Added alternate recipes for black dye from coal/charcoal (Thanks TheDarkPreacher!)
 + Fixed drying rack recipe conflict (Thanks TheDarkPreacher!)
 + Removed corrupted slimes and fire causing events from Silent's Gems
-+ Stopped fruit from dropping automatically in Fruit Trees
++ Stopped fruit from dropping automatically in Fruit Trees (First by config, then by mod ban hammer.)
 + Fixed pile of bricks recipe conflict (Thanks TheDarkPreacher!)
 + Added wisp essence recipes (Thanks TheDarkPreacher!)
 
