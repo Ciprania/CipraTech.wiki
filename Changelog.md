@@ -9,9 +9,12 @@
 
 ### Removed Mods
 + Buzzier Bees
++ Fruit Trees
 + Improved Stations
++ Kiwi
 + More Charcoal
 + Simple Chunkloaders
++ Snow Real Magic
 + Swing Through Grass
 
 ### Updated Mods
