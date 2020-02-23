@@ -18,11 +18,15 @@
 
 ### Updated Mods
 + Biomes O'Plenty
++ McJtyLib
 + PackMenu
++ RFTools Storage
 + Silent Gear
 + Silent's Gems
 + Snad
++ The One Probe
 + U Team Core
++ XNet
 
 ### Config Changes
 + Added datapack recipe for Fuelium from Ethylene (Thanks Mallrat!)
