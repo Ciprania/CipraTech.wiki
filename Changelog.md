@@ -12,7 +12,8 @@
 + Engineer's Decor
 
 ### Config Changes
-+ 
++ Added Silent's Glowroses to dyes recipes (Thanks TheDarkPreacher!)
++ Added Food to Slime recipe (Thanks FoxBot, Taryn, and Mallrat!)
 
 # [v1.0.1](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.1)
 
