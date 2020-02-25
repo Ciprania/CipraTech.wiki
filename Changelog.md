@@ -4,7 +4,7 @@
 
 ### Added Mods
 + Powah!
-- Lollipop
+ * Lollipop
 
 ### Removed Mods
 + CobbleForDays
