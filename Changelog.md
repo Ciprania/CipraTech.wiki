@@ -6,7 +6,7 @@
 +
 
 ### Removed Mods
-+ 
++ CobbleForDays
 
 ### Updated Mods
 + Engineer's Decor
