@@ -8,6 +8,7 @@
 
 ### Removed Mods
 + CobbleForDays
++ Lost Cities (until it updates to fix the crash)
 
 ### Updated Mods
 + _**Forge 31.1.16**_
