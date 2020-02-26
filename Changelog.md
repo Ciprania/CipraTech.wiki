@@ -21,7 +21,8 @@
 ### Config Changes
 + Added Silent's Glowroses to dyes recipes (Thanks TheDarkPreacher!)
 + Added Food to Slime recipe (Thanks FoxBot, Taryn, and Mallrat!)
-+ Fixed clay block concrete recipe issue
++ Hopefully fixed salty foods.
++ Fixed clay block concrete recipe issue.
 
 # [v1.0.1](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.1)
 
