@@ -3,17 +3,20 @@
 # [v1.0.2](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.2) Not Available Yet
 
 ### Added Mods
-+ Powah!
 + Lollipop
++ Powah!
 
 ### Removed Mods
 + CobbleForDays
 + Lost Cities (until it updates to fix the crash)
 
 ### Updated Mods
-+ _**Forge 31.1.16**_
++ _**Forge 31.1.17**_
++ Aquaculture 2
 + Corail Tombstone
 + Engineer's Decor
++ Resourceful Tools
++ The Veggie Way
 
 ### Config Changes
 + Added Silent's Glowroses to dyes recipes (Thanks TheDarkPreacher!)
