@@ -4,9 +4,8 @@
 
 ### Added Mods
 + DimStorage
-+ Enchantability
-+ Lollipop
 + Powah!
++ Lollipop (library for Powah!)
 
 ### Removed Mods
 + CobbleForDays
