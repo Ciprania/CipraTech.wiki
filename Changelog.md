@@ -28,6 +28,7 @@
 + Added Food to Slime recipe (Thanks FoxBot, Taryn, and Mallrat!)
 + Hopefully fixed salty foods.
 + Fixed clay block concrete recipe issue.
++ Made Simply Lights recipes cheaper.
 
 # [v1.0.1](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.1)
 
