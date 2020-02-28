@@ -16,9 +16,13 @@
 + _**Forge 31.1.17**_
 + Aquaculture 2
 + Corail Tombstone
++ CraftTweaker
 + Engineer's Decor
++ PackMenu
++ Prefab
 + Resourceful Tools
 + The Veggie Way
++ Xaero's Minimap
 
 ### Config Changes
 + Added Silent's Glowroses to dyes recipes (Thanks TheDarkPreacher!)
