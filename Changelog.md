@@ -14,7 +14,7 @@
 + Mining Gadgets
 
 ### Removed Mods
-+ 
++ KleeSlabs 
 
 ### Updated Mods
 + /tank/null
