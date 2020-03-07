@@ -4,6 +4,7 @@
 
 ### Added Mods
 + Big Buckets
++ Corail Woodcutter
 + Curios API
 + Curious Elytra
 + Curious Shulker Boxes
