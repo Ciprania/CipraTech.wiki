@@ -4,11 +4,14 @@
 
 ### Added Mods
 + Big Buckets
++ Bookshelf
 + Corail Woodcutter
 + Curios API
 + Curious Elytra
 + Curious Shulker Boxes
++ Dark Utilities
 + Dynamic View
++ Enchantment Descriptions
 + Glasshole
 + Dimensional Worlds
 + Enchantability
