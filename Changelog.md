@@ -38,7 +38,7 @@
 
 
 ### Config Changes
-+ 
++ Disabled Heat in Enchantability (increased tick rates? No.)
 
 # [v1.0.2](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.2)
 
