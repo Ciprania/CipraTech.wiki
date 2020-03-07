@@ -11,6 +11,7 @@
 + Glasshole
 + Dimensional Worlds
 + Enchantability
++ Mining Gadgets
 
 ### Removed Mods
 + 
