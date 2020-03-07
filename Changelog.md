@@ -42,6 +42,7 @@
 ### Config Changes
 + Disabled Heat in Enchantability (increased tick rates? No.)
 + Removed Silent's Gems Chaos effects completely.
++ Tagged powah ores as forge:ores
 
 # [v1.0.2](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.2)
 
