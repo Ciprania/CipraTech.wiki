@@ -7,7 +7,6 @@
 + Curios API
 + Curious Elytra
 + Curious Shulker Boxes
-+ Cyclic
 + Glasshole
 + Dimensional Worlds
 + Enchantability
