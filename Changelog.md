@@ -3,9 +3,13 @@
 # [v1.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.3) Not Available Yet
 
 ### Added Mods
++ Big Buckets
 + Curios API
 + Curious Elytra
 + Curious Shulker Boxes
++ Glasshole
++ Dimensional Worlds
++ Enchantability
 
 ### Removed Mods
 + 
