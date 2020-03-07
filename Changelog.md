@@ -3,13 +3,35 @@
 # [v1.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.3) Not Available Yet
 
 ### Added Mods
-+ 
++ Curios API
++ Curious Elytra
++ Curious Shulker Boxes
 
 ### Removed Mods
 + 
 
 ### Updated Mods
-+ 
++ /tank/null
++ Engineer's Decor
++ Engineer's Tools
++ JAOPCA
++ Lollipop
++ Macaw's Bridges
++ Mekanism
++ Mekanism Generators
++ Mekanism Tools
++ MrCrayfish's Vehicle Mod
++ Nature's Compass
++ PackMenu
++ Patchouli
++ Powah!
++ Resourceful Tools
++ Silent Gear
++ The Veggie Way
++ UTeam Core
++ Water Strainer
++ Xaeros Minimap
+
 
 ### Config Changes
 + 
