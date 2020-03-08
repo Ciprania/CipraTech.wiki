@@ -45,6 +45,8 @@
 + Disabled Heat in Enchantability (increased tick rates? No.)
 + Removed Silent's Gems Chaos effects completely.
 + Tagged powah ores as forge:ores
++ Fixed the slime/salty food recipes
++ Added more uses for PVC.
 
 # [v1.0.2](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.2)
 
