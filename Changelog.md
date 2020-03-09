@@ -1,6 +1,6 @@
 ![](http://saphrym.com/images/cipratech/CipraTechBanner.jpg)
 
-# [v1.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.4) Not Available Yet
+# [v1.0.5](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.5) Not Available Yet
 
 ### Added Mods
 + 
@@ -10,6 +10,22 @@
 
 ### Updated Mods
 + 
+
+### Config Changes
++ 
+
+# [v1.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.4) Not Available Yet
+
+### Added Mods
++ Oscars (Thanks Mallrat!)
+
+### Removed Mods
++ 
+
+### Updated Mods
++ Curios
++ Light Overlay
++ Mining Gadgets
 
 ### Config Changes
 + 
