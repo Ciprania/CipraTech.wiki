@@ -19,16 +19,10 @@
 ### Added Mods
 + Oscars (Thanks Mallrat!)
 
-### Removed Mods
-+ 
-
 ### Updated Mods
 + Curios
 + Light Overlay
 + Mining Gadgets
-
-### Config Changes
-+ 
 
 # [v1.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.3)
 
