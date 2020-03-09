@@ -14,7 +14,7 @@
 ### Config Changes
 + 
 
-# [v1.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.4) Not Available Yet
+# [v1.0.4](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.4)
 
 ### Added Mods
 + Oscars (Thanks Mallrat!)
