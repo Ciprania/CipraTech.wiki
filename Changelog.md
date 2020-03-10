@@ -26,6 +26,8 @@
 
 # [v1.0.3](https://github.com/Ciprania/CipraTech/releases/tag/v1.0.3)
 
+**WARNING:** Before updating to 1.0.3, make sure to remove your Backpacked backpack from your back and put it in your inventory. Otherwise, you WILL lose your stuff.
+
 ### Added Mods
 + Big Buckets
 + Corail Woodcutter
